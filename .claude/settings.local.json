@@ -1,0 +1,21 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm run *)",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\" http://localhost:3000/workspace-builder)",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\" http://localhost:3001/workspace-builder)",
+      "WebFetch(domain:monis.rent)",
+      "Skill(ui-ux-pro-max)",
+      "Skill(ui-ux-pro-max:*)",
+      "WebFetch(domain:strapi.monis.rent)",
+      "WebFetch(domain:www.monis.rent)",
+      "WebSearch",
+      "WebFetch(domain:unsplash.com)",
+      "WebFetch(domain:images.unsplash.com)",
+      "WebFetch(domain:id.desent.io)",
+      "Bash(git init *)",
+      "Bash(git remote *)",
+      "Bash(git add *)"
+    ]
+  }
+}
